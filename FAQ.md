@@ -10,3 +10,8 @@ That’s an probably an issue with your Ethereum testrpc where it doesn’t send
 
 * To install solc: https://github.com/ethereum/cpp-ethereum/wiki/Building-on-MacOS  (see right column for other platforms)
 * Then you can use https://github.com/ConsenSys/testrpc to run a testrpc
+
+
+**3. Is there a video?**
+
+Yes.  https://www.reddit.com/r/ethereum/comments/3bkc84/truffle_%CE%BEthereum_%C3%B0app_%C3%B0ev_environment/
