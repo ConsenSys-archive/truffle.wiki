@@ -7,6 +7,8 @@ Yes. [See Reddit](https://www.reddit.com/r/ethereum/comments/3bkc84/truffle_%CE%
 
 **2. Warning: Couldn't find environment undefined.**
 
+This is just a warning for now. Ignore it.
+
 
 **3. `truffle deploy` is now giving me
 `[Error: Server error:   File "testrpc.py", line 232, in eth_compileSolidity | KeyError: 'solidity’]`**
