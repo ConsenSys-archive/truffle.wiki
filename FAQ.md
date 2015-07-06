@@ -2,7 +2,7 @@
 
 **1. Is there a video?**
 
-Yes. [https://www.reddit.com/r/ethereum/comments/3bkc84/truffle_%CE%BEthereum_%C3%B0app_%C3%B0ev_environment/](https://www.reddit.com/r/ethereum/comments/3bkc84/truffle_%CE%BEthereum_%C3%B0app_%C3%B0ev_environment/)
+Yes. [See Reddit](https://www.reddit.com/r/ethereum/comments/3bkc84/truffle_%CE%BEthereum_%C3%B0app_%C3%B0ev_environment/)
 
 
 **2. Warning: Couldn't find environment undefined.**
