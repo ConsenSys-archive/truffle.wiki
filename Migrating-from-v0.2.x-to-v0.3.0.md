@@ -1,4 +1,4 @@
-Truffle v0.3.0 reorganizes the structure of your dapp, allowing you to better manage built versions of your dapp per environment. It also changes the location of the configuration file to help comprehension, which will also allow for helpful features in the future. 
+Truffle v0.3.0 reorganizes the structure of your dapp, allowing you to better manage built versions of your dapp per environment. It also changes the location of the configuration file to help comprehension, which will allow for helpful features in the future. 
 
 ### Migrating your dapp
 
