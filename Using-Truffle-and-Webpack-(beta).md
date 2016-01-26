@@ -170,4 +170,11 @@ We're using webpack. So let's completely replace the value of the `build` keywor
 
 ### 12. Run the build!
 
-Run `truffle build` from within your project and see if it works. You can also run `webpack` to get the same effect. Cheers!
+Because we have a special Truffle/ether-pudding combo, we need to run Truffle in a non-standard way. To do this, run this command, making sure to replace <workspace/project> with the path to your Truffle project that you just converted to webpack.
+
+```
+$ cd <workspace>/truffle
+$ TRUFFLE_NPM_LOCATION=`pwd` TRUFFLE_WORKING_DIRECTORY=<workspace/project> ./truffle.bash build
+```
+
+This will run your build process, which just runs `webpack` behind the scenes. Let me know if it works!
