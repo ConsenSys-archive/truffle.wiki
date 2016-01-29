@@ -120,9 +120,9 @@ Open up `wepback.config.js`, and change the `entry` configuration so that it poi
 
 Notice that in `webpack.config.js`, we use the CopyWebpackPlugin to move the `index.html` file and `images` directory over during the build process. If you have other/different files and folders you need to copy, change this configuration to match your project.
 
-### 8. Include all your dependencies in your entry file
+### 8. Remove dependencies from `truffle.json`, and `import` instead.
 
-Find your `truffle.json` file and locate the `build` keyword. All the files and folders you list there for `app.js` need to be `import`'ed or `require`'ed instead. Also -- and this is odd, but it's a "webpack-ism" -- you have to import your CSS as well. Here, we're importing a `.scss` file which uses sass imports to include the rest of our CSS. This CSS is pulled out into its own file later on in the build process.
+Find your `truffle.json` file and locate the `build` keyword. All the files and folders you list there for `app.js` need to be `import`'ed or `require`'ed instead, where needed within your application. Also -- and this is odd, but it's a "webpack-ism" -- you have to import your CSS as well. Here, we're importing a `.scss` file which uses sass imports to include the rest of our CSS. We only import the CSS file once in our entry JS file; the resulting CSS will be pulled out into its own file later on in the build process.
 
 ```
 import {} from "../stylesheets/app.scss";
