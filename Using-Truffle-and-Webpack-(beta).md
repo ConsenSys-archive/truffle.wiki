@@ -1,4 +1,8 @@
-WARNING: This page is outdated and no longer maintained. Please see: http://truffleframework.com/tutorials/bundling-with-webpack
+## WARNING: This page is outdated
+
+This page is outdated and no longer maintained. A better, more usable way to integrate Truffle and Webpack can be found [on Truffle's new dedicated website](http://truffleframework.com/tutorials/bundling-with-webpack). The [Truffle website](http://truffleframework.com) contains tutorials, news and help information, as well as links to [Truffle's Gitter chat room](https://gitter.im/ConsenSys/truffle). Don't hesitate to reach out with any questions.
+
+## The old document, for history's sake
 
 **Note:** This document assumes you've started with a project that was originally created using `truffle init` and relied on the default Truffle builder.
 
