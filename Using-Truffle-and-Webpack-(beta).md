@@ -1,4 +1,4 @@
-This is a BETA document. Updated frequently.
+WARNING: This page is outdated and no longer maintained. Please see: http://truffleframework.com/tutorials/bundling-with-webpack
 
 **Note:** This document assumes you've started with a project that was originally created using `truffle init` and relied on the default Truffle builder.
 
