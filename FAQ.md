@@ -18,4 +18,4 @@ Don't have solc or the TestRPC?
 
 If using the default app configuration, simply rename `./app/javascripts/app.coffee` to `./app/javascripts/app.js`, then change the reference to app.coffee inside `app.json` to be instead point to app.js. Truffle will handle the rest from there.
 
-**4. How do I set initialize arguments in test case?**
+**4. How do I set initialize arguments for contract constructor in test case?**
