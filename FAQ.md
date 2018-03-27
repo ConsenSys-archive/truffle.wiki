@@ -19,3 +19,6 @@ Don't have solc or the TestRPC?
 If using the default app configuration, simply rename `./app/javascripts/app.coffee` to `./app/javascripts/app.js`, then change the reference to app.coffee inside `app.json` to be instead point to app.js. Truffle will handle the rest from there.
 
 **4. How do I set initialize arguments for contract constructor in test case?**
+
+**5. How to get early traffic to my Dapp?
+When you finish development and deployment work,  you can submit your Dapp to [Dapp Insight](https://dappinsight.com) to get early traffic.
